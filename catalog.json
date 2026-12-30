@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updatedAt": "2026-12-30T16:04:39Z",
+ "version": 9,
+ "updatedAt": "2026-12-30T16:18:14Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -240,18 +240,18 @@
    "name": "NobiStore",
    "tagline": "All Nobi apps in one place — install, update and open",
    "category": "Tools",
-   "version": "2.7",
-   "versionCode": 9,
+   "version": "2.8",
+   "versionCode": 10,
    "size": "0.7 MB",
    "pkg": "com.nobi.store",
-   "driveId": "12oX8LjVBnbdSDoHS3REjx7cqDV5eVRDH",
-   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.7.apk",
+   "driveId": "1K1O6-0qX_1dXsIxjp8H_S0h-tBjMTFe1",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.8.apk",
    "icon": "icons/com.nobi.store.png",
    "color": "#01875F",
    "letter": "N",
    "updated": "30 Dec 2026",
    "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update — no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
-   "whatsNew": "Beautiful new Profile tab: premium gradient hero with glass catalog pill, dashboard stat cards, cleaner grouped settings and a highlighted update row — matching the v2.6 redesign.",
+   "whatsNew": "Polish pass from the full design review: darker, calmer detail hero in dark mode, glass chip contrast, press feedback on featured card, stat cards and settings rows, smoother screen transitions, and list entrance only on first load.",
    "featured": false
   },
   {
