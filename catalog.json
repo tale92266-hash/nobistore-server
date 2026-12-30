@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-30T17:00:10Z",
+  "version": 15,
+  "updatedAt": "2026-12-30T17:03:21Z",
   "apps": [
     {
       "name": "NobiBoard",
@@ -42,19 +42,19 @@
       "name": "NobiDynamic",
       "tagline": "Dynamic Island pill: music, call, timer, charging, navigation and peeks",
       "category": "Tools",
-      "version": "1.2",
-      "versionCode": 3,
+      "version": "1.3",
+      "versionCode": 4,
       "size": "0.7 MB",
       "pkg": "com.nobi.dynamic",
-      "driveId": "1PM-xwccAG89fso_1tD23bwFoe20lqqeX",
-      "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.2.apk",
+      "driveId": "1Tzr7lhL3vCAqRsZeP1XQJKFfu1z4EEzS",
+      "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.3.apk",
       "icon": "icons/com.nobi.dynamic.png",
       "color": "#0A0A0C",
       "letter": "D",
       "updated": "30 Dec 2026",
       "about": "A Dynamic Island style live pill at the top of the screen. Music with album art and controls, charging percent, a live timer countdown and notification peeks (OTPs never show). Tap to expand, long-press for settings, swipe up to hide. Premium NobiStore-style settings with size, position and feature toggles.",
       "featured": true,
-      "whatsNew": "Full island states (call, silent, Bluetooth, navigation, mini pill). Fixes: music auto play/pause, WhatsApp peeks, smoother expand animation, island hides when idle."
+      "whatsNew": "Advanced island: call/navigation/timer/music/download states, mini pill, lock-screen hide, idle hidden. Fixes music auto play/pause, WhatsApp peeks, smoother animation."
     },
     {
       "name": "NobiLauncher",
