@@ -1,6 +1,6 @@
 {
- "version": 10,
- "updatedAt": "2026-12-30T16:22:39Z",
+ "version": 11,
+ "updatedAt": "2026-12-30T16:28:03Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -240,18 +240,18 @@
    "name": "NobiStore",
    "tagline": "All Nobi apps in one place — install, update and open",
    "category": "Tools",
-   "version": "2.9",
-   "versionCode": 11,
+   "version": "2.10",
+   "versionCode": 12,
    "size": "0.7 MB",
    "pkg": "com.nobi.store",
-   "driveId": "1m3mFiqgQikYYePWvcGASYgKa2qd0oNpB",
-   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.9.apk",
+   "driveId": "1sIKJxSZ1ORcRIdVXfn47e4_12_ltO_UB",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.10.apk",
    "icon": "icons/com.nobi.store.png",
    "color": "#01875F",
    "letter": "N",
    "updated": "30 Dec 2026",
    "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update — no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
-   "whatsNew": "Reusable UI patterns pass: selected pill in the bottom nav, search clear button with a proper no-results panel, catalog loading/error panel with retry, smoother button state changes with double-tap protection, and disabled muted buttons while downloading or installing.",
+   "whatsNew": "Fixed uninstall: tapping Uninstall now opens the system confirmation dialog and removes the app, with the store refreshing right after.",
    "featured": false
   },
   {
