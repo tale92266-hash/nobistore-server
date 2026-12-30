@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updatedAt": "2026-12-30T13:25:16Z",
+ "version": 4,
+ "updatedAt": "2026-12-30T13:42:48Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -235,6 +235,24 @@
    "about": "Lightweight manual token app for the Vi store. Default store ID 115, changeable in Settings. No SMS reading, no automation.",
    "featured": false,
    "whatsNew": "Manual store token app; default store ID 115, changeable in Settings."
+  },
+  {
+   "name": "NobiStore",
+   "tagline": "All Nobi apps in one place — install, update and open",
+   "category": "Tools",
+   "version": "2.3",
+   "versionCode": 5,
+   "size": "0.7 MB",
+   "pkg": "com.nobi.store",
+   "driveId": "1vQxL8PJLeeBl41wZavH82_fKOVTK-mxo",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.3.apk",
+   "icon": "icons/com.nobi.store.png",
+   "color": "#01875F",
+   "letter": "N",
+   "updated": "30 Dec 2026",
+   "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update — no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
+   "whatsNew": "Similar apps now fills a polished 2-column grid, and NobiStore can update itself right inside the store.",
+   "featured": false
   }
  ]
 }

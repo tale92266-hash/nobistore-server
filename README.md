@@ -47,3 +47,17 @@ gitignored — never commit APKs to git).
 NobiStore picks the change up on next launch or pull-to-refresh / Profile →
 Check for updates. Raw GitHub URLs are CDN-cached for a few minutes, so allow
 up to ~5 minutes for a change to show everywhere.
+
+## NobiStore self-update (important)
+
+NobiStore itself is a catalog app (`com.nobi.store`, category Tools) since
+catalog v4 / NobiStore v2.3, so Sam can update the store from inside the
+store. **Every future NobiStore release must follow the same flow**: build,
+upload the APK to Drive for Sam's delivery link, upload it as a release asset
+(`./upload-apk.sh apks/NobiStore-vX.Y.apk`), bump the `com.nobi.store`
+catalog entry (`version`, real `versionCode`, `size`, `downloadUrl`,
+`driveId`, `whatsNew`) plus the top-level catalog `version`, run
+`./update.sh`, and copy the catalog to `../assets/catalog.json` before the
+final build. Installed stores then show the update in the Updates tab, on
+the home banner, and in Profile → Update NobiStore, and install it in-app
+via PackageInstaller (the system restarts the app after a self-update).
