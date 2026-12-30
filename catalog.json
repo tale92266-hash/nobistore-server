@@ -1,6 +1,6 @@
 {
- "version": 11,
- "updatedAt": "2026-12-30T16:28:03Z",
+ "version": 12,
+ "updatedAt": "2026-12-30T16:47:28Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -37,6 +37,24 @@
    "about": "Clean-room PDF editor. Edit real text inside the PDF (no white-cover trick), Hindi and English in the same font, selection-first editing, image move/resize, layers with hide/lock, undo/redo. Save writes back into the same file.",
    "featured": true,
    "whatsNew": "Wide lines are condensed per line so saved PDFs keep their layout without wrapping."
+  },
+  {
+   "name": "NobiDynamic",
+   "tagline": "Dynamic Island pill for music, charging, timer and peeks",
+   "category": "Tools",
+   "version": "1.0",
+   "versionCode": 1,
+   "size": "0.7 MB",
+   "pkg": "com.nobi.dynamic",
+   "driveId": "1x1bsKaUyHU76v5NVReB6EWxDbecsykEu",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.0.apk",
+   "icon": "icons/com.nobi.dynamic.png",
+   "color": "#0A0A0C",
+   "letter": "D",
+   "updated": "30 Dec 2026",
+   "about": "A Dynamic Island style live pill at the top of the screen. Music with album art and controls, charging percent, a live timer countdown and notification peeks (OTPs never show). Tap to expand, long-press for settings, swipe up to hide. Premium NobiStore-style settings with size, position and feature toggles.",
+   "featured": true,
+   "whatsNew": "First release: music, charging, timer and notification peeks in one live pill."
   },
   {
    "name": "NobiLauncher",
