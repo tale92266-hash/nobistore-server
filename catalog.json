@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updatedAt": "2026-12-30T13:42:48Z",
+ "version": 5,
+ "updatedAt": "2026-12-30T14:05:53Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -240,18 +240,36 @@
    "name": "NobiStore",
    "tagline": "All Nobi apps in one place — install, update and open",
    "category": "Tools",
-   "version": "2.3",
-   "versionCode": 5,
+   "version": "2.4",
+   "versionCode": 6,
    "size": "0.7 MB",
    "pkg": "com.nobi.store",
-   "driveId": "1vQxL8PJLeeBl41wZavH82_fKOVTK-mxo",
-   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.3.apk",
+   "driveId": "1gKRqujeyy40l7Xwayq2P1acFi2KWVHWV",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.4.apk",
    "icon": "icons/com.nobi.store.png",
    "color": "#01875F",
    "letter": "N",
    "updated": "30 Dec 2026",
    "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update — no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
-   "whatsNew": "Similar apps now fills a polished 2-column grid, and NobiStore can update itself right inside the store.",
+   "whatsNew": "Profile and Updates pages redesigned, Similar apps centered, original NobiBot added.",
+   "featured": false
+  },
+  {
+   "name": "NobiBot",
+   "tagline": "Personal auto-reply assistant with smart rules",
+   "category": "Work",
+   "version": "1.0",
+   "versionCode": 1,
+   "size": "13.5 MB",
+   "pkg": "com.nobibot.ai",
+   "driveId": "1EZ6xsu0nZCo8NjW8M9BtxZQbWJzQACqD",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiBot-1.0.apk",
+   "icon": "icons/com.nobibot.ai.png",
+   "color": "#6D28D9",
+   "letter": "N",
+   "updated": "30 Dec 2026",
+   "about": "Sam's original NobiBot: a personal auto-reply assistant with a rule editor, conditions, delay and recipient targeting, AI reply and webhook options, plus a home-screen widget and quick-settings tile. Built from the original source and signed with its own fixed key.",
+   "whatsNew": "Original NobiBot added to NobiStore.",
    "featured": false
   }
  ]
