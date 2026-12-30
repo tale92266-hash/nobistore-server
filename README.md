@@ -8,27 +8,41 @@ without reinstalling NobiStore.
 - Catalog: https://raw.githubusercontent.com/tale92266-hash/nobistore-server/main/catalog.json
 - Icons: https://raw.githubusercontent.com/tale92266-hash/nobistore-server/main/icons/<package>.png
 - `index.html` is a simple landing page listing the apps with download links.
-- APK files themselves stay on Google Drive; each catalog entry carries its
-  `driveId` and NobiStore downloads + installs in-app.
+- **APKs are hosted here too**, as assets of the GitHub Release tagged `apps`:
+  https://github.com/tale92266-hash/nobistore-server/releases/tag/apps
+  Each catalog entry carries `downloadUrl` pointing at its release asset, and
+  NobiStore downloads + installs in-app from there (no browser). This replaced
+  Google Drive downloads in catalog v2 / NobiStore v2.1: the Drive files are
+  private, so unauthenticated in-app downloads were redirected to a Google
+  login page. `driveId` stays in the catalog only as a fallback reference;
+  do not change Drive sharing to work around it.
 
 Note: this was meant to be a Vercel static deployment, but the connected
 Vercel scope (`tale92266-hashs-projects`) returned 403 "not authorized" for
-reads and deployments, and no authorize tool was available. GitHub raw serves
-the same static files free, with no sleep and no build step.
+reads and deployments, and no authorize tool was available. GitHub raw +
+Releases serve the same files free, with no sleep and no build step.
 
-## How to update the catalog (one command)
+## How to publish a new app version (one flow)
 
-1. Edit `catalog.json` in `~/workspace/NobiStore/server/`:
+Local working copy: `~/workspace/NobiStore/server/` (APK cache in `apks/`,
+gitignored — never commit APKs to git).
+
+1. Upload the new APK to the `apps` release (replaces a same-name asset):
+   `./upload-apk.sh apks/<App>-<version>.apk`
+   Use a clean asset name like `NobiFile-V26.apk`. It prints the asset URL.
+2. Edit `catalog.json`:
    - bump the top-level `version` by 1,
    - set `updatedAt` to now (ISO UTC),
-   - add/update the app entry: `name, tagline, category, version,
-     versionCode, size, pkg, driveId, icon, color, letter, updated, about,
-     featured`. `versionCode` must be the real one from
-     `aapt2 dump badging` (0 = unknown, then no Update button is shown).
-2. If it is a new app, add its real launcher icon as `icons/<package>.png`
-   (192x192 PNG).
-3. Run `./update.sh` in `~/workspace/NobiStore/server/`. It validates the
-   JSON and pushes everything to this repo in one commit.
+   - update the app entry: `version`, `versionCode` (real value from
+     `aapt2 dump badging`; 0 = unknown, then no Update button is shown),
+     `size`, `downloadUrl` (the release asset URL from step 1), `updated`,
+     and `driveId` if the Drive copy changed.
+   - New app: add a full entry plus its real launcher icon as
+     `icons/<package>.png` (192x192 PNG).
+3. Run `./update.sh`. It validates the JSON and pushes catalog + index +
+   icons + scripts to this repo in one commit.
+4. Also copy the new catalog over the app's bundled fallback before the next
+   NobiStore build: `cp catalog.json ../assets/catalog.json`.
 
 NobiStore picks the change up on next launch or pull-to-refresh / Profile →
 Check for updates. Raw GitHub URLs are CDN-cached for a few minutes, so allow
