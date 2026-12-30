@@ -1,6 +1,6 @@
 {
- "version": 12,
- "updatedAt": "2026-12-30T16:47:28Z",
+ "version": 13,
+ "updatedAt": "2026-12-30T16:52:51Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -18,7 +18,7 @@
    "updated": "24 Dec 2026",
    "about": "Sam's flagship keyboard. Stock Gboard feel with a custom slang row, ghost typing, double-tap caps lock, emoji picker, battery indicator and themes. Popup shape stays exactly like stock, only the colour follows the theme.",
    "featured": true,
-   "whatsNew": "Slang edits now apply live with a quick keyboard restart — no reinstall needed."
+   "whatsNew": "Slang edits now apply live with a quick keyboard restart \u2014 no reinstall needed."
   },
   {
    "name": "NobiPDF",
@@ -42,19 +42,19 @@
    "name": "NobiDynamic",
    "tagline": "Dynamic Island pill for music, charging, timer and peeks",
    "category": "Tools",
-   "version": "1.0",
-   "versionCode": 1,
+   "version": "1.1",
+   "versionCode": 2,
    "size": "0.7 MB",
    "pkg": "com.nobi.dynamic",
-   "driveId": "1x1bsKaUyHU76v5NVReB6EWxDbecsykEu",
-   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.0.apk",
+   "driveId": "19NAqPZmxyDHReFLf8QAydSRuri3amRHo",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.1.apk",
    "icon": "icons/com.nobi.dynamic.png",
    "color": "#0A0A0C",
    "letter": "D",
    "updated": "30 Dec 2026",
    "about": "A Dynamic Island style live pill at the top of the screen. Music with album art and controls, charging percent, a live timer countdown and notification peeks (OTPs never show). Tap to expand, long-press for settings, swipe up to hide. Premium NobiStore-style settings with size, position and feature toggles.",
    "featured": true,
-   "whatsNew": "First release: music, charging, timer and notification peeks in one live pill."
+   "whatsNew": "System alerts no longer peek in the island."
   },
   {
    "name": "NobiLauncher",
@@ -72,7 +72,7 @@
    "updated": "30 Dec 2026",
    "about": "Native Canvas launcher, only about 160 KB. Aurora wallpaper, glass dock, Nobi icon theme, home folders, real widgets, app drawer with A-Z rail, Personal/Work sections and a live refresh-rate readout in Settings.",
    "featured": false,
-   "whatsNew": "A–Z rail rebuilt for reliable slide-to-letter, plus a home-return settle animation."
+   "whatsNew": "A\u2013Z rail rebuilt for reliable slide-to-letter, plus a home-return settle animation."
   },
   {
    "name": "NobiTerminal",
@@ -256,7 +256,7 @@
   },
   {
    "name": "NobiStore",
-   "tagline": "All Nobi apps in one place — install, update and open",
+   "tagline": "All Nobi apps in one place \u2014 install, update and open",
    "category": "Tools",
    "version": "2.10",
    "versionCode": 12,
@@ -268,7 +268,7 @@
    "color": "#01875F",
    "letter": "N",
    "updated": "30 Dec 2026",
-   "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update — no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
+   "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update \u2014 no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
    "whatsNew": "Fixed uninstall: tapping Uninstall now opens the system confirmation dialog and removes the app, with the store refreshing right after.",
    "featured": false
   },
