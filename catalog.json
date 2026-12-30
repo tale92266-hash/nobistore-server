@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updatedAt": "2026-12-30T13:06:34Z",
+ "version": 3,
+ "updatedAt": "2026-12-30T13:25:16Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -17,7 +17,8 @@
    "letter": "B",
    "updated": "24 Dec 2026",
    "about": "Sam's flagship keyboard. Stock Gboard feel with a custom slang row, ghost typing, double-tap caps lock, emoji picker, battery indicator and themes. Popup shape stays exactly like stock, only the colour follows the theme.",
-   "featured": true
+   "featured": true,
+   "whatsNew": "Slang edits now apply live with a quick keyboard restart — no reinstall needed."
   },
   {
    "name": "NobiPDF",
@@ -34,7 +35,8 @@
    "letter": "P",
    "updated": "27 Dec 2026",
    "about": "Clean-room PDF editor. Edit real text inside the PDF (no white-cover trick), Hindi and English in the same font, selection-first editing, image move/resize, layers with hide/lock, undo/redo. Save writes back into the same file.",
-   "featured": true
+   "featured": true,
+   "whatsNew": "Wide lines are condensed per line so saved PDFs keep their layout without wrapping."
   },
   {
    "name": "NobiLauncher",
@@ -51,7 +53,8 @@
    "letter": "L",
    "updated": "30 Dec 2026",
    "about": "Native Canvas launcher, only about 160 KB. Aurora wallpaper, glass dock, Nobi icon theme, home folders, real widgets, app drawer with A-Z rail, Personal/Work sections and a live refresh-rate readout in Settings.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "A–Z rail rebuilt for reliable slide-to-letter, plus a home-return settle animation."
   },
   {
    "name": "NobiTerminal",
@@ -68,7 +71,8 @@
    "letter": "T",
    "updated": "24 Dec 2026",
    "about": "Termux rebuilt as NobiTerminal with its own package mirror. apt and pkg both work, nodejs installs cleanly, glass theme and shrink-to-fit text that never truncates.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Glass theme, apt and pkg both working, and shrink-to-fit text that never truncates."
   },
   {
    "name": "NobiCode",
@@ -85,7 +89,8 @@
    "letter": "C",
    "updated": "22 Dec 2026",
    "about": "Flat VS Code-style editor with tabs, syntax highlighting and zero ads. Built for editing real projects directly on the phone.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Flat VS Code-style interface with tabs and syntax highlighting, zero ads."
   },
   {
    "name": "NobiFile",
@@ -102,7 +107,8 @@
    "letter": "F",
    "updated": "24 Dec 2026",
    "about": "Material Files fork with a thin heading, breadcrumbs and sidebar shortcuts straight into Nobi Code and Nobi Terminal folders.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Folder-shaped back button in the breadcrumb strip and sidebar shortcuts to Nobi Code and Terminal."
   },
   {
    "name": "Vitreo Launcher",
@@ -119,7 +125,8 @@
    "letter": "V",
    "updated": "25 Dec 2026",
    "about": "iOS-look launcher with squircle icons and iQOO smoothness up to 144Hz. Note: app close/recents animation is controlled by the system, so it cannot be 100% iPhone.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Sharper iPhone-style icons with thumbnail zoom, tuned for 144Hz smoothness."
   },
   {
    "name": "Google Dialer + Magic Call",
@@ -136,7 +143,8 @@
    "letter": "D",
    "updated": "22 Dec 2026",
    "about": "Phone by Google, everything stock, with Magic Call added on the real call screen. Universal ARM build for Android 11 and above.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Login screen polish on top of the server gate; Magic Call stays on the real call screen."
   },
   {
    "name": "SmartDialer2",
@@ -153,7 +161,8 @@
    "letter": "S",
    "updated": "22 Dec 2026",
    "about": "SmartDialer2 v26, server-connected build with login.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Server-connected build with login."
   },
   {
    "name": "InstaNobi",
@@ -170,7 +179,8 @@
    "letter": "I",
    "updated": "15 Dec 2026",
    "about": "Ghost Typing lives inside the DM '+' menu only (one message, one by one, or loop) with no Accessibility service. Reply Assist is fully manual: Send one, or Cancel.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Ghost Typing is now gated to DM threads only, so it never leaks into stories."
   },
   {
    "name": "NobiFont",
@@ -187,7 +197,8 @@
    "letter": "F",
    "updated": "2026",
    "about": "Applies the iOS emoji font across the whole phone, not just the keyboard. This is the stable nobi2 build; restore from inside the app or Settings font style if you ever want to roll back.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Stable build for system-wide iOS emoji, with one-tap restore if you ever want to roll back."
   },
   {
    "name": "NobiBot AutoResponder",
@@ -204,7 +215,8 @@
    "letter": "R",
    "updated": "2026",
    "about": "Personal auto-reply app with your own rules. Not for store templates, just your own chats.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Personal auto-reply rules for your own chats."
   },
   {
    "name": "Vi Token",
@@ -221,7 +233,8 @@
    "letter": "V",
    "updated": "14 Dec 2026",
    "about": "Lightweight manual token app for the Vi store. Default store ID 115, changeable in Settings. No SMS reading, no automation.",
-   "featured": false
+   "featured": false,
+   "whatsNew": "Manual store token app; default store ID 115, changeable in Settings."
   }
  ]
 }
