@@ -14,7 +14,7 @@ BRANCH="main"
 
 python3 -m json.tool catalog.json > /dev/null || { echo "catalog.json is not valid JSON"; exit 1; }
 
-ARGS=("catalog.json:$PWD/catalog.json" "index.html:$PWD/index.html" "README.md:$PWD/README.md" "update.sh:$PWD/update.sh" "upload-apk.py:$PWD/upload-apk.py" "upload-apk.sh:$PWD/upload-apk.sh" ".gitignore:$PWD/.gitignore")
+ARGS=("catalog.json:$PWD/catalog.json" "index.html:$PWD/index.html" "README.md:$PWD/README.md" "update.sh:$PWD/update.sh" "upload-apk.py:$PWD/upload-apk.py" "upload-apk.sh:$PWD/upload-apk.sh" "extract-icon.py:$PWD/extract-icon.py" ".gitignore:$PWD/.gitignore")
 for icon in icons/*.png; do
   ARGS+=("$icon:$PWD/$icon")
 done

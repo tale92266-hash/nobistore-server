@@ -29,7 +29,12 @@ gitignored — never commit APKs to git).
 
 1. Upload the new APK to the `apps` release (replaces a same-name asset):
    `./upload-apk.sh apks/<App>-<version>.apk`
-   Use a clean asset name like `NobiFile-V26.apk`. It prints the asset URL.
+   Use a clean asset name like `NobiFile-V26.apk`. It prints the asset URL
+   and then **automatically extracts the app's real launcher icon from
+   inside that exact APK** into `icons/<package>.png` (192x192, adaptive
+   background+foreground rendered like the launcher). Icons always come
+   from the hosted APK — never hand-made, never from the phone. To refresh
+   every icon from the cached APKs: `python3 extract-icon.py --all`.
 2. Edit `catalog.json`:
    - bump the top-level `version` by 1,
    - set `updatedAt` to now (ISO UTC),
@@ -37,8 +42,10 @@ gitignored — never commit APKs to git).
      `aapt2 dump badging`; 0 = unknown, then no Update button is shown),
      `size`, `downloadUrl` (the release asset URL from step 1), `updated`,
      and `driveId` if the Drive copy changed.
-   - New app: add a full entry plus its real launcher icon as
-     `icons/<package>.png` (192x192 PNG).
+   - New app: add a full entry (its icon was already extracted in step 1).
+   - Icon cache: the app requests `icons/<package>.png?v=<versionCode>`
+     and caches per versionCode, so bumping `versionCode` in the catalog
+     is what makes the store fetch the new APK's icon automatically.
 3. Run `./update.sh`. It validates the JSON and pushes catalog + index +
    icons + scripts to this repo in one commit.
 4. Also copy the new catalog over the app's bundled fallback before the next

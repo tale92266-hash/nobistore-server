@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updatedAt": "2026-12-30T14:05:53Z",
+ "version": 6,
+ "updatedAt": "2026-12-30T14:16:39Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -240,18 +240,18 @@
    "name": "NobiStore",
    "tagline": "All Nobi apps in one place — install, update and open",
    "category": "Tools",
-   "version": "2.4",
-   "versionCode": 6,
+   "version": "2.5",
+   "versionCode": 7,
    "size": "0.7 MB",
    "pkg": "com.nobi.store",
-   "driveId": "1gKRqujeyy40l7Xwayq2P1acFi2KWVHWV",
-   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.4.apk",
+   "driveId": "1H92eVgBUjtAwP0hP9nYxLTxslhOcSpkB",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiStore-v2.5.apk",
    "icon": "icons/com.nobi.store.png",
    "color": "#01875F",
    "letter": "N",
    "updated": "30 Dec 2026",
    "about": "Sam's own app store. Every Nobi app in one place with real icons, search, categories and one-tap in-app install and update — no browser, no login. The catalog and APKs live on Sam's mini server, so new versions appear here automatically, including updates to NobiStore itself.",
-   "whatsNew": "Profile and Updates pages redesigned, Similar apps centered, original NobiBot added.",
+   "whatsNew": "Icons always match the app on the server — extracted from the hosted APK itself and refreshed automatically on every update.",
    "featured": false
   },
   {
