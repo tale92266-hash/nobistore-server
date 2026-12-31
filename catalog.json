@@ -1,6 +1,6 @@
 {
- "version": 21,
- "updatedAt": "2026-12-31T07:59:02Z",
+ "version": 22,
+ "updatedAt": "2026-12-31T08:11:25Z",
  "apps": [
   {
    "name": "NobiBoard",
@@ -42,19 +42,19 @@
    "name": "NobiDynamic",
    "tagline": "Dynamic Island pill: music, call, timer, charging, navigation and peeks",
    "category": "Tools",
-   "version": "1.5",
-   "versionCode": 6,
+   "version": "1.6",
+   "versionCode": 7,
    "size": "0.7 MB",
    "pkg": "com.nobi.dynamic",
-   "driveId": "1uxYxZnxVS2dJB-VjawSufxDYEcVBy9c_",
-   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.5.apk",
+   "driveId": "1H0DIWLfRem3zfPAx5O20pJwx0_FmLq4x",
+   "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiDynamic-v1.6.apk",
    "icon": "icons/com.nobi.dynamic.png",
    "color": "#0A0A0C",
    "letter": "D",
    "updated": "31 Dec 2026",
    "about": "A Dynamic Island style live pill at the top of the screen. Music with album art and controls, charging percent, a live timer countdown and notification peeks (OTPs never show). Tap to expand, long-press for settings, swipe up to hide. Premium NobiStore-style settings with size, position and feature toggles.",
    "featured": true,
-   "whatsNew": "Optimized for iQOO Z10 5G: pill aligns to the punch-hole camera with fine adjust, AMOLED pure black, 120Hz spring, curved-edge clearance, Keep Island Alive card for OriginOS, honest charging watt and time left, real phone info card."
+   "whatsNew": "Incoming calls show name and photo, iPhone-style: big round DP, pulsing accept button, ongoing call with DP, name, timer, mute and speaker, missed-call peek with DP."
   },
   {
    "name": "NobiLauncher",
