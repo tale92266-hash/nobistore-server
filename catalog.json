@@ -1,24 +1,24 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-31T03:47:28Z",
+  "version": 18,
+  "updatedAt": "2026-12-31T04:06:20Z",
   "apps": [
     {
       "name": "NobiBoard",
       "tagline": "Gboard-style keyboard with slang row, ghost typing and caps lock",
       "category": "Keyboard & Fonts",
-      "version": "977",
-      "versionCode": 176071977,
+      "version": "978",
+      "versionCode": 176071978,
       "size": "101.3 MB",
       "pkg": "com.nobi.nobiboard",
-      "driveId": "1hY7BHsD-CtHujimT0YD6qheboe1QR_HB",
-      "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiBoard-977.apk",
+      "driveId": "162a7WGB4YjamOp4CJaMaNJ1Zr0qRVkNs",
+      "downloadUrl": "https://github.com/tale92266-hash/nobistore-server/releases/download/apps/NobiBoard-978.apk",
       "icon": "icons/com.nobi.nobiboard.png",
       "color": "#1A73E8",
       "letter": "B",
       "updated": "31 Dec 2026",
       "about": "Sam's flagship keyboard. Stock Gboard feel with a custom slang row, ghost typing, double-tap caps lock, emoji picker, battery indicator and themes. Popup shape stays exactly like stock, only the colour follows the theme.",
       "featured": true,
-      "whatsNew": "Slang chips are now one uniform size — long words get a wider chip, text never shrinks or jumps while typing."
+      "whatsNew": "Slang chips stay perfect on language change — full background, label centred inside, uniform size in every language."
     },
     {
       "name": "NobiPDF",
